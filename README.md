@@ -3,13 +3,16 @@ This repository contains my work for a Machine Learning competition focused on n
 The UNSW-NB15 dataset was developed by the Australian Centre for Cyber Security (ACCS) and contains modern network traffic with both legitimate activities and nine categories of cyberattacks. It includes 49 network flow features extracted from over 2.5 million records, making it a challenging benchmark for intrusion detection systems.
 
 🎯 Project Goals
+
 Perform in-depth exploratory data analysis (EDA)
 Handle class imbalance and overlapping attack classes
 Engineer meaningful features from network traffic
 Train and optimize machine learning models
 Evaluate performance using Macro F1-Score
 Develop a competitive intrusion detection system (IDS)
+
 📊 Dataset
+
 Dataset: UNSW-NB15
 Task: Multi-class Classification
 Features: 49 network traffic features
@@ -24,7 +27,9 @@ Reconnaissance
 Shellcode
 Worms
 Normal Traffic
+
 🔬 Workflow
+
 Data Cleaning & Preprocessing
 Exploratory Data Analysis
 Feature Engineering
@@ -33,7 +38,9 @@ Model Training
 Hyperparameter Optimization
 Error Analysis
 Ensemble Learning
+
 🛠️ Models Explored
+
 CatBoost
 XGBoost
 LightGBM
